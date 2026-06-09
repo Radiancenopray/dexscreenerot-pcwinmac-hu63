@@ -1,4 +1,4 @@
-# 
+# Novo dexscreener sniper bot predefinições para Mac OS | Instantâneo dexscreener sniper bot predefinições para PC Windows. Com indexação de blockchain e estratégias de back-running — otimizado para máximo desempeño en cada plataforma.
 
 
 
